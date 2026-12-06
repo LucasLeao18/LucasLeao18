@@ -12,16 +12,16 @@
 <text x="946" y="48" font-size="11" font-weight="600" fill="#576c87" text-anchor="start">ATUALIZAÇÃO DIÁRIA</text>
 <rect x="32" y="131" width="247" height="91" rx="14" fill="#ffffff" stroke="#dbe4ef"/>
 <text x="50" y="158" font-size="11" font-weight="600" fill="#576c87" text-anchor="start">LINHAS ADICIONADAS</text>
-<text x="50" y="197" font-size="27" font-weight="700" fill="#00877e" text-anchor="start">22.071.305</text>
+<text x="50" y="197" font-size="27" font-weight="700" fill="#00877e" text-anchor="start">22.073.115</text>
 <rect x="295" y="131" width="247" height="91" rx="14" fill="#ffffff" stroke="#dbe4ef"/>
 <text x="313" y="158" font-size="11" font-weight="600" fill="#576c87" text-anchor="start">LINHAS REMOVIDAS</text>
-<text x="313" y="197" font-size="27" font-weight="700" fill="#bc4f1b" text-anchor="start">316.232</text>
+<text x="313" y="197" font-size="27" font-weight="700" fill="#bc4f1b" text-anchor="start">316.435</text>
 <rect x="558" y="131" width="247" height="91" rx="14" fill="#ffffff" stroke="#dbe4ef"/>
 <text x="576" y="158" font-size="11" font-weight="600" fill="#576c87" text-anchor="start">COMMITS</text>
-<text x="576" y="197" font-size="27" font-weight="700" fill="#396de0" text-anchor="start">1.578</text>
+<text x="576" y="197" font-size="27" font-weight="700" fill="#396de0" text-anchor="start">1.587</text>
 <rect x="821" y="131" width="247" height="91" rx="14" fill="#ffffff" stroke="#dbe4ef"/>
 <text x="839" y="158" font-size="11" font-weight="600" fill="#576c87" text-anchor="start">REPOSITÓRIOS</text>
-<text x="839" y="197" font-size="27" font-weight="700" fill="#14243c" text-anchor="start">80</text>
+<text x="839" y="197" font-size="27" font-weight="700" fill="#14243c" text-anchor="start">82</text>
 <rect x="32" y="244" width="502" height="248" rx="14" fill="#ffffff" stroke="#dbe4ef"/>
 <text x="52" y="274" font-size="15" font-weight="600" fill="#14243c" text-anchor="start">Linhas adicionadas · acumulado</text>
 <path d="M 94 451.0 H 507" stroke="#dbe4ef" stroke-dasharray="3 5"/>
@@ -32,8 +32,8 @@
 <text x="84" y="355.6666666666667" font-size="11" font-weight="400" fill="#576c87" text-anchor="end">14,7 mi</text>
 <path d="M 94 302.0 H 507" stroke="#dbe4ef" stroke-dasharray="3 5"/>
 <text x="84" y="306.0" font-size="11" font-weight="400" fill="#576c87" text-anchor="end">22,1 mi</text>
-<path d="M 94.00 451.00 L 103.60 449.34 L 113.21 449.34 L 122.81 449.34 L 132.42 449.34 L 142.02 449.34 L 151.63 449.34 L 161.23 449.34 L 170.84 449.34 L 180.44 449.34 L 190.05 449.34 L 199.65 449.34 L 209.26 449.34 L 218.86 449.34 L 228.47 449.30 L 238.07 447.14 L 247.67 447.14 L 257.28 447.10 L 266.88 447.10 L 276.49 447.10 L 286.09 447.10 L 295.70 447.10 L 305.30 447.10 L 314.91 447.10 L 324.51 447.10 L 334.12 447.09 L 343.72 447.00 L 353.33 446.76 L 362.93 436.65 L 372.53 436.63 L 382.14 436.61 L 391.74 429.84 L 401.35 419.99 L 410.95 419.71 L 420.56 419.66 L 430.16 419.54 L 439.77 318.29 L 449.37 308.22 L 458.98 307.32 L 468.58 306.30 L 478.19 305.88 L 487.79 305.06 L 497.40 302.00 L 507.00 302.00 L 507.00 451 L 94 451 Z" fill="url(#add-fill)"/>
-<path d="M 94.00 451.00 L 103.60 449.34 L 113.21 449.34 L 122.81 449.34 L 132.42 449.34 L 142.02 449.34 L 151.63 449.34 L 161.23 449.34 L 170.84 449.34 L 180.44 449.34 L 190.05 449.34 L 199.65 449.34 L 209.26 449.34 L 218.86 449.34 L 228.47 449.30 L 238.07 447.14 L 247.67 447.14 L 257.28 447.10 L 266.88 447.10 L 276.49 447.10 L 286.09 447.10 L 295.70 447.10 L 305.30 447.10 L 314.91 447.10 L 324.51 447.10 L 334.12 447.09 L 343.72 447.00 L 353.33 446.76 L 362.93 436.65 L 372.53 436.63 L 382.14 436.61 L 391.74 429.84 L 401.35 419.99 L 410.95 419.71 L 420.56 419.66 L 430.16 419.54 L 439.77 318.29 L 449.37 308.22 L 458.98 307.32 L 468.58 306.30 L 478.19 305.88 L 487.79 305.06 L 497.40 302.00 L 507.00 302.00" fill="none" stroke="#00877e" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"/>
+<path d="M 94.00 451.00 L 103.60 449.34 L 113.21 449.34 L 122.81 449.34 L 132.42 449.34 L 142.02 449.34 L 151.63 449.34 L 161.23 449.34 L 170.84 449.34 L 180.44 449.34 L 190.05 449.34 L 199.65 449.34 L 209.26 449.34 L 218.86 449.34 L 228.47 449.30 L 238.07 447.14 L 247.67 447.14 L 257.28 447.10 L 266.88 447.10 L 276.49 447.10 L 286.09 447.10 L 295.70 447.10 L 305.30 447.10 L 314.91 447.10 L 324.51 447.10 L 334.12 447.09 L 343.72 447.00 L 353.33 446.77 L 362.93 436.65 L 372.53 436.63 L 382.14 436.61 L 391.74 429.84 L 401.35 419.99 L 410.95 419.71 L 420.56 419.67 L 430.16 419.54 L 439.77 318.31 L 449.37 308.23 L 458.98 307.33 L 468.58 306.32 L 478.19 305.89 L 487.79 305.07 L 497.40 302.01 L 507.00 302.00 L 507.00 451 L 94 451 Z" fill="url(#add-fill)"/>
+<path d="M 94.00 451.00 L 103.60 449.34 L 113.21 449.34 L 122.81 449.34 L 132.42 449.34 L 142.02 449.34 L 151.63 449.34 L 161.23 449.34 L 170.84 449.34 L 180.44 449.34 L 190.05 449.34 L 199.65 449.34 L 209.26 449.34 L 218.86 449.34 L 228.47 449.30 L 238.07 447.14 L 247.67 447.14 L 257.28 447.10 L 266.88 447.10 L 276.49 447.10 L 286.09 447.10 L 295.70 447.10 L 305.30 447.10 L 314.91 447.10 L 324.51 447.10 L 334.12 447.09 L 343.72 447.00 L 353.33 446.77 L 362.93 436.65 L 372.53 436.63 L 382.14 436.61 L 391.74 429.84 L 401.35 419.99 L 410.95 419.71 L 420.56 419.67 L 430.16 419.54 L 439.77 318.31 L 449.37 308.23 L 458.98 307.33 L 468.58 306.32 L 478.19 305.89 L 487.79 305.07 L 497.40 302.01 L 507.00 302.00" fill="none" stroke="#00877e" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"/>
 <circle cx="507.00" cy="302.00" r="4" fill="#00877e" stroke="#ffffff" stroke-width="2"/>
 <text x="94.0" y="474" font-size="11" font-weight="400" fill="#576c87" text-anchor="start">mai 2023</text>
 <text x="228.46511627906978" y="474" font-size="11" font-weight="400" fill="#576c87" text-anchor="middle">jul 2024</text>
@@ -49,8 +49,8 @@
 <text x="618" y="355.6666666666667" font-size="11" font-weight="400" fill="#576c87" text-anchor="end">211 mil</text>
 <path d="M 628 302.0 H 1041" stroke="#dbe4ef" stroke-dasharray="3 5"/>
 <text x="618" y="306.0" font-size="11" font-weight="400" fill="#576c87" text-anchor="end">316 mil</text>
-<path d="M 628.00 451.00 L 637.60 451.00 L 647.21 451.00 L 656.81 451.00 L 666.42 451.00 L 676.02 451.00 L 685.63 451.00 L 695.23 451.00 L 704.84 451.00 L 714.44 451.00 L 724.05 451.00 L 733.65 451.00 L 743.26 450.98 L 752.86 450.93 L 762.47 449.76 L 772.07 449.65 L 781.67 449.65 L 791.28 449.09 L 800.88 449.06 L 810.49 448.87 L 820.09 448.87 L 829.70 448.87 L 839.30 448.87 L 848.91 448.87 L 858.51 448.87 L 868.12 448.81 L 877.72 446.77 L 887.33 446.02 L 896.93 445.36 L 906.53 444.48 L 916.14 444.14 L 925.74 423.98 L 935.35 421.98 L 944.95 420.91 L 954.56 420.29 L 964.16 419.06 L 973.77 415.65 L 983.37 402.52 L 992.98 397.30 L 1002.58 395.39 L 1012.19 392.51 L 1021.79 307.42 L 1031.40 302.00 L 1041.00 302.00 L 1041.00 451 L 628 451 Z" fill="url(#del-fill)"/>
-<path d="M 628.00 451.00 L 637.60 451.00 L 647.21 451.00 L 656.81 451.00 L 666.42 451.00 L 676.02 451.00 L 685.63 451.00 L 695.23 451.00 L 704.84 451.00 L 714.44 451.00 L 724.05 451.00 L 733.65 451.00 L 743.26 450.98 L 752.86 450.93 L 762.47 449.76 L 772.07 449.65 L 781.67 449.65 L 791.28 449.09 L 800.88 449.06 L 810.49 448.87 L 820.09 448.87 L 829.70 448.87 L 839.30 448.87 L 848.91 448.87 L 858.51 448.87 L 868.12 448.81 L 877.72 446.77 L 887.33 446.02 L 896.93 445.36 L 906.53 444.48 L 916.14 444.14 L 925.74 423.98 L 935.35 421.98 L 944.95 420.91 L 954.56 420.29 L 964.16 419.06 L 973.77 415.65 L 983.37 402.52 L 992.98 397.30 L 1002.58 395.39 L 1012.19 392.51 L 1021.79 307.42 L 1031.40 302.00 L 1041.00 302.00" fill="none" stroke="#bc4f1b" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"/>
+<path d="M 628.00 451.00 L 637.60 451.00 L 647.21 451.00 L 656.81 451.00 L 666.42 451.00 L 676.02 451.00 L 685.63 451.00 L 695.23 451.00 L 704.84 451.00 L 714.44 451.00 L 724.05 451.00 L 733.65 451.00 L 743.26 450.98 L 752.86 450.93 L 762.47 449.76 L 772.07 449.65 L 781.67 449.65 L 791.28 449.09 L 800.88 449.06 L 810.49 448.87 L 820.09 448.87 L 829.70 448.87 L 839.30 448.87 L 848.91 448.87 L 858.51 448.87 L 868.12 448.82 L 877.72 446.77 L 887.33 446.02 L 896.93 445.36 L 906.53 444.48 L 916.14 444.14 L 925.74 424.00 L 935.35 422.00 L 944.95 420.93 L 954.56 420.31 L 964.16 419.08 L 973.77 415.67 L 983.37 402.55 L 992.98 397.33 L 1002.58 395.43 L 1012.19 392.55 L 1021.79 307.52 L 1031.40 302.10 L 1041.00 302.00 L 1041.00 451 L 628 451 Z" fill="url(#del-fill)"/>
+<path d="M 628.00 451.00 L 637.60 451.00 L 647.21 451.00 L 656.81 451.00 L 666.42 451.00 L 676.02 451.00 L 685.63 451.00 L 695.23 451.00 L 704.84 451.00 L 714.44 451.00 L 724.05 451.00 L 733.65 451.00 L 743.26 450.98 L 752.86 450.93 L 762.47 449.76 L 772.07 449.65 L 781.67 449.65 L 791.28 449.09 L 800.88 449.06 L 810.49 448.87 L 820.09 448.87 L 829.70 448.87 L 839.30 448.87 L 848.91 448.87 L 858.51 448.87 L 868.12 448.82 L 877.72 446.77 L 887.33 446.02 L 896.93 445.36 L 906.53 444.48 L 916.14 444.14 L 925.74 424.00 L 935.35 422.00 L 944.95 420.93 L 954.56 420.31 L 964.16 419.08 L 973.77 415.67 L 983.37 402.55 L 992.98 397.33 L 1002.58 395.43 L 1012.19 392.55 L 1021.79 307.52 L 1031.40 302.10 L 1041.00 302.00" fill="none" stroke="#bc4f1b" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"/>
 <circle cx="1041.00" cy="302.00" r="4" fill="#bc4f1b" stroke="#ffffff" stroke-width="2"/>
 <text x="628.0" y="474" font-size="11" font-weight="400" fill="#576c87" text-anchor="start">mai 2023</text>
 <text x="762.4651162790698" y="474" font-size="11" font-weight="400" fill="#576c87" text-anchor="middle">jul 2024</text>
@@ -87,12 +87,13 @@
 <rect x="954.00" y="600.93" width="18.00" height="20.07" rx="3" fill="#396de0" opacity=".85"/>
 <rect x="976.00" y="562.20" width="18.00" height="58.80" rx="3" fill="#396de0" opacity=".85"/>
 <rect x="998.00" y="558.00" width="18.00" height="63.00" rx="3" fill="#396de0" opacity=".85"/>
+<rect x="1020.00" y="618.90" width="18.00" height="2.10" rx="3" fill="#396de0" opacity=".85"/>
 <text x="52" y="562" font-size="10" font-weight="400" fill="#576c87" text-anchor="start">270</text>
 <text x="72.0" y="644" font-size="11" font-weight="400" fill="#576c87" text-anchor="start">mai 2023</text>
 <text x="387.16279069767444" y="644" font-size="11" font-weight="400" fill="#576c87" text-anchor="middle">jul 2024</text>
 <text x="724.8372093023255" y="644" font-size="11" font-weight="400" fill="#576c87" text-anchor="middle">out 2025</text>
 <text x="1040.0" y="644" font-size="11" font-weight="400" fill="#576c87" text-anchor="end">dez 2026</text>
 <text x="32" y="690" font-size="12" font-weight="400" fill="#576c87" text-anchor="start">Somente totais agregados · inclui arquivos de texto e dependências</text>
-<text x="1068" y="690" font-size="12" font-weight="400" fill="#576c87" text-anchor="end">Atualizado em 02 dez 2026</text>
+<text x="1068" y="690" font-size="12" font-weight="400" fill="#576c87" text-anchor="end">Atualizado em 06 dez 2026</text>
 </g>
 </svg>
