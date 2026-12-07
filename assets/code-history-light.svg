@@ -12,13 +12,13 @@
 <text x="946" y="48" font-size="11" font-weight="600" fill="#576c87" text-anchor="start">ATUALIZAÇÃO DIÁRIA</text>
 <rect x="32" y="131" width="247" height="91" rx="14" fill="#ffffff" stroke="#dbe4ef"/>
 <text x="50" y="158" font-size="11" font-weight="600" fill="#576c87" text-anchor="start">LINHAS ADICIONADAS</text>
-<text x="50" y="197" font-size="27" font-weight="700" fill="#00877e" text-anchor="start">22.073.115</text>
+<text x="50" y="197" font-size="27" font-weight="700" fill="#00877e" text-anchor="start">22.073.116</text>
 <rect x="295" y="131" width="247" height="91" rx="14" fill="#ffffff" stroke="#dbe4ef"/>
 <text x="313" y="158" font-size="11" font-weight="600" fill="#576c87" text-anchor="start">LINHAS REMOVIDAS</text>
 <text x="313" y="197" font-size="27" font-weight="700" fill="#bc4f1b" text-anchor="start">316.435</text>
 <rect x="558" y="131" width="247" height="91" rx="14" fill="#ffffff" stroke="#dbe4ef"/>
 <text x="576" y="158" font-size="11" font-weight="600" fill="#576c87" text-anchor="start">COMMITS</text>
-<text x="576" y="197" font-size="27" font-weight="700" fill="#396de0" text-anchor="start">1.587</text>
+<text x="576" y="197" font-size="27" font-weight="700" fill="#396de0" text-anchor="start">1.588</text>
 <rect x="821" y="131" width="247" height="91" rx="14" fill="#ffffff" stroke="#dbe4ef"/>
 <text x="839" y="158" font-size="11" font-weight="600" fill="#576c87" text-anchor="start">REPOSITÓRIOS</text>
 <text x="839" y="197" font-size="27" font-weight="700" fill="#14243c" text-anchor="start">82</text>
@@ -87,13 +87,13 @@
 <rect x="954.00" y="600.93" width="18.00" height="20.07" rx="3" fill="#396de0" opacity=".85"/>
 <rect x="976.00" y="562.20" width="18.00" height="58.80" rx="3" fill="#396de0" opacity=".85"/>
 <rect x="998.00" y="558.00" width="18.00" height="63.00" rx="3" fill="#396de0" opacity=".85"/>
-<rect x="1020.00" y="618.90" width="18.00" height="2.10" rx="3" fill="#396de0" opacity=".85"/>
+<rect x="1020.00" y="618.67" width="18.00" height="2.33" rx="3" fill="#396de0" opacity=".85"/>
 <text x="52" y="562" font-size="10" font-weight="400" fill="#576c87" text-anchor="start">270</text>
 <text x="72.0" y="644" font-size="11" font-weight="400" fill="#576c87" text-anchor="start">mai 2023</text>
 <text x="387.16279069767444" y="644" font-size="11" font-weight="400" fill="#576c87" text-anchor="middle">jul 2024</text>
 <text x="724.8372093023255" y="644" font-size="11" font-weight="400" fill="#576c87" text-anchor="middle">out 2025</text>
 <text x="1040.0" y="644" font-size="11" font-weight="400" fill="#576c87" text-anchor="end">dez 2026</text>
 <text x="32" y="690" font-size="12" font-weight="400" fill="#576c87" text-anchor="start">Somente totais agregados · inclui arquivos de texto e dependências</text>
-<text x="1068" y="690" font-size="12" font-weight="400" fill="#576c87" text-anchor="end">Atualizado em 06 dez 2026</text>
+<text x="1068" y="690" font-size="12" font-weight="400" fill="#576c87" text-anchor="end">Atualizado em 07 dez 2026</text>
 </g>
 </svg>
